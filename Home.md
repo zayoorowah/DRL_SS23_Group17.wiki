@@ -13,12 +13,29 @@ This project was created as part of the Neurodynamics lecture at the _University
   - [📃 Paper](#-paper)
   - [📝 Authors](#-authors)
   - [📎 License](#-license)
+  <p align="right">(<a href="#top">back to top</a>)</p>
+
+
+
 [What Is Hystrix?](https://github.com/Netflix/Hystrix/wiki#what)
 [What Is Hystrix For?](https://github.com/Netflix/Hystrix/wiki#purpose)
 [What Problem Does Hystrix Solve?](https://github.com/Netflix/Hystrix/wiki#problem)
 [What Design Principles Underlie Hystrix?](https://github.com/Netflix/Hystrix/wiki#principles)
 [How Does Hystrix Accomplish Its Goals?](https://github.com/Netflix/Hystrix/wiki#how)
-  <p align="right">(<a href="#top">back to top</a>)</p>
+What Is Hystrix?
+In a distributed environment, inevitably some of the many service dependencies will fail. Hystrix is a library that helps you control the interactions between these distributed services by adding latency tolerance and fault tolerance logic. Hystrix does this by isolating points of access between the services, stopping cascading failures across them, and providing fallback options, all of which improve your system’s overall resiliency.
+
+History of Hystrix
+Hystrix evolved out of resilience engineering work that the Netflix API team began in 2011. In 2012, Hystrix continued to evolve and mature, and many teams within Netflix adopted it. Today tens of billions of thread-isolated, and hundreds of billions of semaphore-isolated calls are executed via Hystrix every day at Netflix. This has resulted in a dramatic improvement in uptime and resilience.
+
+The following links provide more context around Hystrix and the challenges that it attempts to address:
+
+[“Making Netflix API More Resilient”](http://techblog.netflix.com/2011/12/making-netflix-api-more-resilient.html)
+[“Fault Tolerance in a High Volume, Distributed System”](http://techblog.netflix.com/2012/02/fault-tolerance-in-high-volume.html)
+[“Performance and Fault Tolerance for the Netflix API”](https://speakerdeck.com/benjchristensen/performance-and-fault-tolerance-for-the-netflix-api-august-2012)
+[“Application Resilience in a Service-oriented Architecture”](http://programming.oreilly.com/2013/06/application-resilience-in-a-service-oriented-architecture.html)
+[“Application Resilience Engineering & Operations at Netflix”] (https://speakerdeck.com/benjchristensen/application-resilience-engineering-and-operations-at-netflix)
+What Is Hystrix For?
 
 ## What Is Peter's Algorithm(PA)
 Artificial Neural Networks (ANNs) are only loosely inspired by the human brain while Spiking Neural Networks (SNNs) incorporate various concepts of it.
