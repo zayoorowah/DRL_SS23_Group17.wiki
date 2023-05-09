@@ -1,5 +1,5 @@
-# A simple Implementation of an SNN
-## Neurodynamics Project - Group 10
+# Peter's Algorithm
+## Microcosm AI
 This project was created as part of the Neurodynamics lecture at the _University Osnabrück, Germany_. It contains a simple from scratch implementation of a Spiking-Neural-Network with STDP in Python
 <p align="right">(<a href="#top">back to top</a>)</p>
 
