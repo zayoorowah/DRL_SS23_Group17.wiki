@@ -4,8 +4,8 @@ This project was created as part of the Neurodynamics lecture at the _University
 <p align="right">(<a href="#top">back to top</a>)</p>
 
 ## 📖 Table of Contents
-  - [❓ Why?](#-why)
-  - [✨ Features](#-features)
+  - [What Is Peter's Algorithm(PA)](#-What Is Peter's Algorithm(PA))
+  - [What Is PA For?](#-What Is PA For?)
   - [💻 Usage](#-usage)
   - [💾 Structure](#-structure)
   - [🚫 Limitations](#-limitations)
@@ -13,6 +13,11 @@ This project was created as part of the Neurodynamics lecture at the _University
   - [📃 Paper](#-paper)
   - [📝 Authors](#-authors)
   - [📎 License](#-license)
+[What Is Hystrix?](https://github.com/Netflix/Hystrix/wiki#what)
+[What Is Hystrix For?](https://github.com/Netflix/Hystrix/wiki#purpose)
+[What Problem Does Hystrix Solve?](https://github.com/Netflix/Hystrix/wiki#problem)
+[What Design Principles Underlie Hystrix?](https://github.com/Netflix/Hystrix/wiki#principles)
+[How Does Hystrix Accomplish Its Goals?](https://github.com/Netflix/Hystrix/wiki#how)
   <p align="right">(<a href="#top">back to top</a>)</p>
 
 ## ❓ Why?
