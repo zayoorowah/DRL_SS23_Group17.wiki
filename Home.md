@@ -3,20 +3,20 @@
 This project was created as part of the Neurodynamics lecture at the _University Osnabrück, Germany_. It contains a simple from scratch implementation of a Spiking-Neural-Network with STDP in Python
 <p align="right">(<a href="#top">back to top</a>)</p>
 
-## 📖 Table of Contents
-  - [What Is Peter's Algorithm(PA)](#-what-is-peter's-algorithm(pa))
-  - [💻 Usage](#-usage)
-  - [💾 Structure](#-structure)
-  - [PA](#-pa)
-  - [📊 Poster](#-poster)
-  - [📃 Paper](#-paper)
-  - [📝 Authors](#-authors)
-  - [📎 License](#-license)
+## Table of Contents
+  - [What Is Peter's Algorithm(PA)](#-what-is-peters-algorithmpa)
+  - [What Is PA for](#-what-is-pa-for)
+  - [Usage](#usage)
+  - [Structure](#-structure)
+  - [Limitations](#-limitations)
+  - [Authors](#-authors)
+  - [License](#-lincense)
+  
   <p align="right">(<a href="#top">back to top</a>)</p>
 
 
 
-# What Is Peter's Algorithm(PA)
+## What Is Peter's Algorithm(PA)
 Artificial Neural Networks (ANNs) are only loosely inspired by the human brain while Spiking Neural Networks (SNNs) incorporate various concepts of it.
 Spike Time Dependent Plasticity (STDP) is one of the most commonly used biologically inspired unsupervised learning rules for SNNs.<br/>
 In order to obtain a better understanding of SNNs we compared their performance in image classification to Fully-Connected ANNs using the MNIST dataset. <br/> 
