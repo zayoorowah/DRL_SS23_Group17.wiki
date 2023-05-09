@@ -20,7 +20,7 @@ This project was created as part of the Neurodynamics lecture at the _University
 [How Does Hystrix Accomplish Its Goals?](https://github.com/Netflix/Hystrix/wiki#how)
   <p align="right">(<a href="#top">back to top</a>)</p>
 
-## ❓ Why?
+## What Is Peter's Algorithm(PA)
 Artificial Neural Networks (ANNs) are only loosely inspired by the human brain while Spiking Neural Networks (SNNs) incorporate various concepts of it.
 Spike Time Dependent Plasticity (STDP) is one of the most commonly used biologically inspired unsupervised learning rules for SNNs.<br/>
 In order to obtain a better understanding of SNNs we compared their performance in image classification to Fully-Connected ANNs using the MNIST dataset. <br/> 
@@ -29,7 +29,7 @@ For this to work, we had to transform the data for the SNN into rate-encoded spi
 As a major part of our work, we provide a comprehensible implementation of an STDP-based SNN.
 <p align="right">(<a href="#top">back to top</a>)</p>
 
-## ✨ Features
+## What Is PA For?
 With the files we provided you can either train your own Spiking-Neural-Network or do inference on existing pretrained weights. For training you can either use the dataset we uploaded in the MNIST folder and subfolders or you can simply use the MNIST dataset provided by tensorflow. Therefore in the [SNN.py](SNN.py) file you can find examples for both, how to convert your own image data into spike trains and how to transform an existing tensorflow dataset into spike trains.<br/>
 <p align="right">(<a href="#top">back to top</a>)</p>
 
