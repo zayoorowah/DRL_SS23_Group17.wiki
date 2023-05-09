@@ -6,6 +6,8 @@ This project was created as part of the Neurodynamics lecture at the _University
 ## 📖 Table of Contents
   - [What Is Peter's Algorithm(PA)](https://github.com/zayoorowah/DRL_SS23_Group17/wiki#What Is Peter's Algorithm(PA))
   - [What Is PA For?](https://github.com/zayoorowah/DRL_SS23_Group17/wiki#What Is PA For?)
+
+  - [[What Is Peter's Algorithm(PA)|https://github.com/zayoorowah/DRL_SS23_Group17/wiki#What Is Peter's Algorithm(PA)]]
   - [💻 Usage](#-usage)
   - [💾 Structure](#-structure)
   - [🚫 Limitations](#-limitations)
