@@ -19,7 +19,7 @@ This project was created as part of the Neurodynamics lecture at the _University
 
 
 
-## What Is Peter's Algorithm(PA)
+# What Is Peter's Algorithm(PA)
 Artificial Neural Networks (ANNs) are only loosely inspired by the human brain while Spiking Neural Networks (SNNs) incorporate various concepts of it.
 Spike Time Dependent Plasticity (STDP) is one of the most commonly used biologically inspired unsupervised learning rules for SNNs.<br/>
 In order to obtain a better understanding of SNNs we compared their performance in image classification to Fully-Connected ANNs using the MNIST dataset. <br/> 
