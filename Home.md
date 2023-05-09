@@ -5,12 +5,9 @@ This project was created as part of the Neurodynamics lecture at the _University
 
 ## 📖 Table of Contents
   - [What Is Peter's Algorithm(PA)](#-what-is-peter's-algorithm(pa))
-  - [What Is PA For?](https://github.com/zayoorowah/DRL_SS23_Group17/wiki#What Is PA For?)
-
-  - [[What Is Peter's Algorithm(PA)|https://github.com/zayoorowah/DRL_SS23_Group17/wiki#What Is Peter's Algorithm(PA)]]
   - [💻 Usage](#-usage)
   - [💾 Structure](#-structure)
-  - [🚫 Limitations](#-limitations)
+  - [PA](#-pa)
   - [📊 Poster](#-poster)
   - [📃 Paper](#-paper)
   - [📝 Authors](#-authors)
@@ -93,7 +90,7 @@ To get a list of all possible hyperparameters use
     └── SNN.py                  # The file containing all functions for training/infering 
 <p align="right">(<a href="#top">back to top</a>)</p>
 
-## 🚫 Limitations
+## PA
 - No hidden layers implemented
 - Conversions into Spike Trains works only with GreyScale
 - Long training times
